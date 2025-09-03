@@ -1,0 +1,472 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\AMIRA\\source\\repos\\CRUDBackend\\DatabandTask\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7F171448-CDCA-412F-9FC4-B8D860C74B8E}|DatabandTask\\DatabandTask.csproj|c:\\users\\amira\\source\\repos\\crudbackend\\databandtask\\databandtask\\controllers\\dailytaskcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7F171448-CDCA-412F-9FC4-B8D860C74B8E}|DatabandTask\\DatabandTask.csproj|solutionrelative:databandtask\\controllers\\dailytaskcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F171448-CDCA-412F-9FC4-B8D860C74B8E}|DatabandTask\\DatabandTask.csproj|c:\\users\\amira\\source\\repos\\crudbackend\\databandtask\\databandtask\\services\\dailytaskservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7F171448-CDCA-412F-9FC4-B8D860C74B8E}|DatabandTask\\DatabandTask.csproj|solutionrelative:databandtask\\services\\dailytaskservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F171448-CDCA-412F-9FC4-B8D860C74B8E}|DatabandTask\\DatabandTask.csproj|c:\\users\\amira\\source\\repos\\crudbackend\\databandtask\\databandtask\\dtos\\gettasksrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7F171448-CDCA-412F-9FC4-B8D860C74B8E}|DatabandTask\\DatabandTask.csproj|solutionrelative:databandtask\\dtos\\gettasksrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F171448-CDCA-412F-9FC4-B8D860C74B8E}|DatabandTask\\DatabandTask.csproj|c:\\users\\amira\\source\\repos\\crudbackend\\databandtask\\databandtask\\dtos\\createtaskdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7F171448-CDCA-412F-9FC4-B8D860C74B8E}|DatabandTask\\DatabandTask.csproj|solutionrelative:databandtask\\dtos\\createtaskdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F171448-CDCA-412F-9FC4-B8D860C74B8E}|DatabandTask\\DatabandTask.csproj|c:\\users\\amira\\source\\repos\\crudbackend\\databandtask\\databandtask\\common\\shared\\pagedresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7F171448-CDCA-412F-9FC4-B8D860C74B8E}|DatabandTask\\DatabandTask.csproj|solutionrelative:databandtask\\common\\shared\\pagedresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F171448-CDCA-412F-9FC4-B8D860C74B8E}|DatabandTask\\DatabandTask.csproj|c:\\users\\amira\\source\\repos\\crudbackend\\databandtask\\databandtask\\services\\interfaces\\idailytaskservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7F171448-CDCA-412F-9FC4-B8D860C74B8E}|DatabandTask\\DatabandTask.csproj|solutionrelative:databandtask\\services\\interfaces\\idailytaskservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F171448-CDCA-412F-9FC4-B8D860C74B8E}|DatabandTask\\DatabandTask.csproj|c:\\users\\amira\\source\\repos\\crudbackend\\databandtask\\databandtask\\common\\shared\\pagedresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7F171448-CDCA-412F-9FC4-B8D860C74B8E}|DatabandTask\\DatabandTask.csproj|solutionrelative:databandtask\\common\\shared\\pagedresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F171448-CDCA-412F-9FC4-B8D860C74B8E}|DatabandTask\\DatabandTask.csproj|c:\\users\\amira\\source\\repos\\crudbackend\\databandtask\\databandtask\\common\\shared\\paginationrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7F171448-CDCA-412F-9FC4-B8D860C74B8E}|DatabandTask\\DatabandTask.csproj|solutionrelative:databandtask\\common\\shared\\paginationrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F171448-CDCA-412F-9FC4-B8D860C74B8E}|DatabandTask\\DatabandTask.csproj|c:\\users\\amira\\source\\repos\\crudbackend\\databandtask\\databandtask\\common\\custommapping.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7F171448-CDCA-412F-9FC4-B8D860C74B8E}|DatabandTask\\DatabandTask.csproj|solutionrelative:databandtask\\common\\custommapping.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F171448-CDCA-412F-9FC4-B8D860C74B8E}|DatabandTask\\DatabandTask.csproj|c:\\users\\amira\\source\\repos\\crudbackend\\databandtask\\databandtask\\dtos\\tasklistdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7F171448-CDCA-412F-9FC4-B8D860C74B8E}|DatabandTask\\DatabandTask.csproj|solutionrelative:databandtask\\dtos\\tasklistdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F171448-CDCA-412F-9FC4-B8D860C74B8E}|DatabandTask\\DatabandTask.csproj|c:\\users\\amira\\source\\repos\\crudbackend\\databandtask\\databandtask\\dtos\\dailytaskdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7F171448-CDCA-412F-9FC4-B8D860C74B8E}|DatabandTask\\DatabandTask.csproj|solutionrelative:databandtask\\dtos\\dailytaskdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F171448-CDCA-412F-9FC4-B8D860C74B8E}|DatabandTask\\DatabandTask.csproj|c:\\users\\amira\\source\\repos\\crudbackend\\databandtask\\databandtask\\enums\\taskpiority.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7F171448-CDCA-412F-9FC4-B8D860C74B8E}|DatabandTask\\DatabandTask.csproj|solutionrelative:databandtask\\enums\\taskpiority.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F171448-CDCA-412F-9FC4-B8D860C74B8E}|DatabandTask\\DatabandTask.csproj|c:\\users\\amira\\source\\repos\\crudbackend\\databandtask\\databandtask\\enums\\status.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7F171448-CDCA-412F-9FC4-B8D860C74B8E}|DatabandTask\\DatabandTask.csproj|solutionrelative:databandtask\\enums\\status.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F171448-CDCA-412F-9FC4-B8D860C74B8E}|DatabandTask\\DatabandTask.csproj|c:\\users\\amira\\source\\repos\\crudbackend\\databandtask\\databandtask\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7F171448-CDCA-412F-9FC4-B8D860C74B8E}|DatabandTask\\DatabandTask.csproj|solutionrelative:databandtask\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F171448-CDCA-412F-9FC4-B8D860C74B8E}|DatabandTask\\DatabandTask.csproj|c:\\users\\amira\\source\\repos\\crudbackend\\databandtask\\databandtask\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{7F171448-CDCA-412F-9FC4-B8D860C74B8E}|DatabandTask\\DatabandTask.csproj|solutionrelative:databandtask\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F171448-CDCA-412F-9FC4-B8D860C74B8E}|DatabandTask\\DatabandTask.csproj|c:\\users\\amira\\source\\repos\\crudbackend\\databandtask\\databandtask\\repositories\\repository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7F171448-CDCA-412F-9FC4-B8D860C74B8E}|DatabandTask\\DatabandTask.csproj|solutionrelative:databandtask\\repositories\\repository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F171448-CDCA-412F-9FC4-B8D860C74B8E}|DatabandTask\\DatabandTask.csproj|c:\\users\\amira\\source\\repos\\crudbackend\\databandtask\\databandtask\\common\\expressionextension.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7F171448-CDCA-412F-9FC4-B8D860C74B8E}|DatabandTask\\DatabandTask.csproj|solutionrelative:databandtask\\common\\expressionextension.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F171448-CDCA-412F-9FC4-B8D860C74B8E}|DatabandTask\\DatabandTask.csproj|c:\\users\\amira\\source\\repos\\crudbackend\\databandtask\\databandtask\\data\\entities\\dailytask.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7F171448-CDCA-412F-9FC4-B8D860C74B8E}|DatabandTask\\DatabandTask.csproj|solutionrelative:databandtask\\data\\entities\\dailytask.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F171448-CDCA-412F-9FC4-B8D860C74B8E}|DatabandTask\\DatabandTask.csproj|c:\\users\\amira\\source\\repos\\crudbackend\\databandtask\\databandtask\\common\\shared\\queryparameters.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7F171448-CDCA-412F-9FC4-B8D860C74B8E}|DatabandTask\\DatabandTask.csproj|solutionrelative:databandtask\\common\\shared\\queryparameters.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F171448-CDCA-412F-9FC4-B8D860C74B8E}|DatabandTask\\DatabandTask.csproj|c:\\users\\amira\\source\\repos\\crudbackend\\databandtask\\databandtask\\repositories\\interfaces\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7F171448-CDCA-412F-9FC4-B8D860C74B8E}|DatabandTask\\DatabandTask.csproj|solutionrelative:databandtask\\repositories\\interfaces\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F171448-CDCA-412F-9FC4-B8D860C74B8E}|DatabandTask\\DatabandTask.csproj|c:\\users\\amira\\source\\repos\\crudbackend\\databandtask\\databandtask\\common\\shared\\baseresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7F171448-CDCA-412F-9FC4-B8D860C74B8E}|DatabandTask\\DatabandTask.csproj|solutionrelative:databandtask\\common\\shared\\baseresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F171448-CDCA-412F-9FC4-B8D860C74B8E}|DatabandTask\\DatabandTask.csproj|c:\\users\\amira\\source\\repos\\crudbackend\\databandtask\\databandtask\\common\\consts.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7F171448-CDCA-412F-9FC4-B8D860C74B8E}|DatabandTask\\DatabandTask.csproj|solutionrelative:databandtask\\common\\consts.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F171448-CDCA-412F-9FC4-B8D860C74B8E}|DatabandTask\\DatabandTask.csproj|c:\\users\\amira\\source\\repos\\crudbackend\\databandtask\\databandtask\\dtos\\updatetaskdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7F171448-CDCA-412F-9FC4-B8D860C74B8E}|DatabandTask\\DatabandTask.csproj|solutionrelative:databandtask\\dtos\\updatetaskdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F171448-CDCA-412F-9FC4-B8D860C74B8E}|DatabandTask\\DatabandTask.csproj|c:\\users\\amira\\source\\repos\\crudbackend\\databandtask\\databandtask\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7F171448-CDCA-412F-9FC4-B8D860C74B8E}|DatabandTask\\DatabandTask.csproj|solutionrelative:databandtask\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F171448-CDCA-412F-9FC4-B8D860C74B8E}|DatabandTask\\DatabandTask.csproj|c:\\users\\amira\\source\\repos\\crudbackend\\databandtask\\databandtask\\databandtask.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{7F171448-CDCA-412F-9FC4-B8D860C74B8E}|DatabandTask\\DatabandTask.csproj|solutionrelative:databandtask\\databandtask.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 1101,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:132:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{a2c8b774-0984-495f-8428-e6140b2d66e0}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "PagedResponse.cs",
+              "DocumentMoniker": "C:\\Users\\AMIRA\\source\\repos\\CRUDBackend\\DatabandTask\\DatabandTask\\Common\\Shared\\PagedResponse.cs",
+              "RelativeDocumentMoniker": "DatabandTask\\Common\\Shared\\PagedResponse.cs",
+              "ToolTip": "C:\\Users\\AMIRA\\source\\repos\\CRUDBackend\\DatabandTask\\DatabandTask\\Common\\Shared\\PagedResponse.cs",
+              "RelativeToolTip": "DatabandTask\\Common\\Shared\\PagedResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T17:54:06.346Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DailyTaskController.cs",
+              "DocumentMoniker": "C:\\Users\\AMIRA\\source\\repos\\CRUDBackend\\DatabandTask\\DatabandTask\\Controllers\\DailyTaskController.cs",
+              "RelativeDocumentMoniker": "DatabandTask\\Controllers\\DailyTaskController.cs",
+              "ToolTip": "C:\\Users\\AMIRA\\source\\repos\\CRUDBackend\\DatabandTask\\DatabandTask\\Controllers\\DailyTaskController.cs*",
+              "RelativeToolTip": "DatabandTask\\Controllers\\DailyTaskController.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAiwEMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T11:13:51.692Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DailyTaskService.cs",
+              "DocumentMoniker": "C:\\Users\\AMIRA\\source\\repos\\CRUDBackend\\DatabandTask\\DatabandTask\\Services\\DailyTaskService.cs",
+              "RelativeDocumentMoniker": "DatabandTask\\Services\\DailyTaskService.cs",
+              "ToolTip": "C:\\Users\\AMIRA\\source\\repos\\CRUDBackend\\DatabandTask\\DatabandTask\\Services\\DailyTaskService.cs",
+              "RelativeToolTip": "DatabandTask\\Services\\DailyTaskService.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAnwBYAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T08:49:45.432Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "PagedResult.cs",
+              "DocumentMoniker": "C:\\Users\\AMIRA\\source\\repos\\CRUDBackend\\DatabandTask\\DatabandTask\\Common\\Shared\\PagedResult.cs",
+              "RelativeDocumentMoniker": "DatabandTask\\Common\\Shared\\PagedResult.cs",
+              "ToolTip": "C:\\Users\\AMIRA\\source\\repos\\CRUDBackend\\DatabandTask\\DatabandTask\\Common\\Shared\\PagedResult.cs",
+              "RelativeToolTip": "DatabandTask\\Common\\Shared\\PagedResult.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T11:47:28.892Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IDailyTaskService.cs",
+              "DocumentMoniker": "C:\\Users\\AMIRA\\source\\repos\\CRUDBackend\\DatabandTask\\DatabandTask\\Services\\Interfaces\\IDailyTaskService.cs",
+              "RelativeDocumentMoniker": "DatabandTask\\Services\\Interfaces\\IDailyTaskService.cs",
+              "ToolTip": "C:\\Users\\AMIRA\\source\\repos\\CRUDBackend\\DatabandTask\\DatabandTask\\Services\\Interfaces\\IDailyTaskService.cs",
+              "RelativeToolTip": "DatabandTask\\Services\\Interfaces\\IDailyTaskService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAgAAABmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T08:38:48.251Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CreateTaskDto.cs",
+              "DocumentMoniker": "C:\\Users\\AMIRA\\source\\repos\\CRUDBackend\\DatabandTask\\DatabandTask\\Dtos\\CreateTaskDto.cs",
+              "RelativeDocumentMoniker": "DatabandTask\\Dtos\\CreateTaskDto.cs",
+              "ToolTip": "C:\\Users\\AMIRA\\source\\repos\\CRUDBackend\\DatabandTask\\DatabandTask\\Dtos\\CreateTaskDto.cs",
+              "RelativeToolTip": "DatabandTask\\Dtos\\CreateTaskDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAQAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T08:40:31.701Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "GetTasksRequest.cs",
+              "DocumentMoniker": "C:\\Users\\AMIRA\\source\\repos\\CRUDBackend\\DatabandTask\\DatabandTask\\Dtos\\GetTasksRequest.cs",
+              "RelativeDocumentMoniker": "DatabandTask\\Dtos\\GetTasksRequest.cs",
+              "ToolTip": "C:\\Users\\AMIRA\\source\\repos\\CRUDBackend\\DatabandTask\\DatabandTask\\Dtos\\GetTasksRequest.cs",
+              "RelativeToolTip": "DatabandTask\\Dtos\\GetTasksRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAgAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T11:54:23.188Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "PaginationRequest.cs",
+              "DocumentMoniker": "C:\\Users\\AMIRA\\source\\repos\\CRUDBackend\\DatabandTask\\DatabandTask\\Common\\Shared\\PaginationRequest.cs",
+              "RelativeDocumentMoniker": "DatabandTask\\Common\\Shared\\PaginationRequest.cs",
+              "ToolTip": "C:\\Users\\AMIRA\\source\\repos\\CRUDBackend\\DatabandTask\\DatabandTask\\Common\\Shared\\PaginationRequest.cs",
+              "RelativeToolTip": "DatabandTask\\Common\\Shared\\PaginationRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAIAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T11:52:22.431Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "CustomMapping.cs",
+              "DocumentMoniker": "C:\\Users\\AMIRA\\source\\repos\\CRUDBackend\\DatabandTask\\DatabandTask\\Common\\CustomMapping.cs",
+              "RelativeDocumentMoniker": "DatabandTask\\Common\\CustomMapping.cs",
+              "ToolTip": "C:\\Users\\AMIRA\\source\\repos\\CRUDBackend\\DatabandTask\\DatabandTask\\Common\\CustomMapping.cs",
+              "RelativeToolTip": "DatabandTask\\Common\\CustomMapping.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T08:51:33.801Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "TaskListDto.cs",
+              "DocumentMoniker": "C:\\Users\\AMIRA\\source\\repos\\CRUDBackend\\DatabandTask\\DatabandTask\\Dtos\\TaskListDto.cs",
+              "RelativeDocumentMoniker": "DatabandTask\\Dtos\\TaskListDto.cs",
+              "ToolTip": "C:\\Users\\AMIRA\\source\\repos\\CRUDBackend\\DatabandTask\\DatabandTask\\Dtos\\TaskListDto.cs",
+              "RelativeToolTip": "DatabandTask\\Dtos\\TaskListDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T17:38:50.464Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "DailyTaskDto.cs",
+              "DocumentMoniker": "C:\\Users\\AMIRA\\source\\repos\\CRUDBackend\\DatabandTask\\DatabandTask\\Dtos\\DailyTaskDto.cs",
+              "RelativeDocumentMoniker": "DatabandTask\\Dtos\\DailyTaskDto.cs",
+              "ToolTip": "C:\\Users\\AMIRA\\source\\repos\\CRUDBackend\\DatabandTask\\DatabandTask\\Dtos\\DailyTaskDto.cs",
+              "RelativeToolTip": "DatabandTask\\Dtos\\DailyTaskDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAYAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T08:47:59.582Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "TaskPiority.cs",
+              "DocumentMoniker": "C:\\Users\\AMIRA\\source\\repos\\CRUDBackend\\DatabandTask\\DatabandTask\\Enums\\TaskPiority.cs",
+              "RelativeDocumentMoniker": "DatabandTask\\Enums\\TaskPiority.cs",
+              "ToolTip": "C:\\Users\\AMIRA\\source\\repos\\CRUDBackend\\DatabandTask\\DatabandTask\\Enums\\TaskPiority.cs",
+              "RelativeToolTip": "DatabandTask\\Enums\\TaskPiority.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T08:12:59.469Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Status.cs",
+              "DocumentMoniker": "C:\\Users\\AMIRA\\source\\repos\\CRUDBackend\\DatabandTask\\DatabandTask\\Enums\\Status.cs",
+              "RelativeDocumentMoniker": "DatabandTask\\Enums\\Status.cs",
+              "ToolTip": "C:\\Users\\AMIRA\\source\\repos\\CRUDBackend\\DatabandTask\\DatabandTask\\Enums\\Status.cs",
+              "RelativeToolTip": "DatabandTask\\Enums\\Status.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T08:14:07.954Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\AMIRA\\source\\repos\\CRUDBackend\\DatabandTask\\DatabandTask\\Program.cs",
+              "RelativeDocumentMoniker": "DatabandTask\\Program.cs",
+              "ToolTip": "C:\\Users\\AMIRA\\source\\repos\\CRUDBackend\\DatabandTask\\DatabandTask\\Program.cs",
+              "RelativeToolTip": "DatabandTask\\Program.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAAB4AAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T08:16:28.137Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\AMIRA\\source\\repos\\CRUDBackend\\DatabandTask\\DatabandTask\\appsettings.json",
+              "RelativeDocumentMoniker": "DatabandTask\\appsettings.json",
+              "ToolTip": "C:\\Users\\AMIRA\\source\\repos\\CRUDBackend\\DatabandTask\\DatabandTask\\appsettings.json",
+              "RelativeToolTip": "DatabandTask\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-03T08:19:31.998Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Repository.cs",
+              "DocumentMoniker": "C:\\Users\\AMIRA\\source\\repos\\CRUDBackend\\DatabandTask\\DatabandTask\\Repositories\\Repository.cs",
+              "RelativeDocumentMoniker": "DatabandTask\\Repositories\\Repository.cs",
+              "ToolTip": "C:\\Users\\AMIRA\\source\\repos\\CRUDBackend\\DatabandTask\\DatabandTask\\Repositories\\Repository.cs",
+              "RelativeToolTip": "DatabandTask\\Repositories\\Repository.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAuwBQAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T08:30:26.069Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ExpressionExtension.cs",
+              "DocumentMoniker": "C:\\Users\\AMIRA\\source\\repos\\CRUDBackend\\DatabandTask\\DatabandTask\\Common\\ExpressionExtension.cs",
+              "RelativeDocumentMoniker": "DatabandTask\\Common\\ExpressionExtension.cs",
+              "ToolTip": "C:\\Users\\AMIRA\\source\\repos\\CRUDBackend\\DatabandTask\\DatabandTask\\Common\\ExpressionExtension.cs",
+              "RelativeToolTip": "DatabandTask\\Common\\ExpressionExtension.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T12:10:21.821Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "QueryParameters.cs",
+              "DocumentMoniker": "C:\\Users\\AMIRA\\source\\repos\\CRUDBackend\\DatabandTask\\DatabandTask\\Common\\Shared\\QueryParameters.cs",
+              "RelativeDocumentMoniker": "DatabandTask\\Common\\Shared\\QueryParameters.cs",
+              "ToolTip": "C:\\Users\\AMIRA\\source\\repos\\CRUDBackend\\DatabandTask\\DatabandTask\\Common\\Shared\\QueryParameters.cs",
+              "RelativeToolTip": "DatabandTask\\Common\\Shared\\QueryParameters.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T11:46:25.441Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "DailyTask.cs",
+              "DocumentMoniker": "C:\\Users\\AMIRA\\source\\repos\\CRUDBackend\\DatabandTask\\DatabandTask\\Data\\Entities\\DailyTask.cs",
+              "RelativeDocumentMoniker": "DatabandTask\\Data\\Entities\\DailyTask.cs",
+              "ToolTip": "C:\\Users\\AMIRA\\source\\repos\\CRUDBackend\\DatabandTask\\DatabandTask\\Data\\Entities\\DailyTask.cs",
+              "RelativeToolTip": "DatabandTask\\Data\\Entities\\DailyTask.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAwAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T08:11:19.947Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "IRepository.cs",
+              "DocumentMoniker": "C:\\Users\\AMIRA\\source\\repos\\CRUDBackend\\DatabandTask\\DatabandTask\\Repositories\\Interfaces\\IRepository.cs",
+              "RelativeDocumentMoniker": "DatabandTask\\Repositories\\Interfaces\\IRepository.cs",
+              "ToolTip": "C:\\Users\\AMIRA\\source\\repos\\CRUDBackend\\DatabandTask\\DatabandTask\\Repositories\\Interfaces\\IRepository.cs",
+              "RelativeToolTip": "DatabandTask\\Repositories\\Interfaces\\IRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAcAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T08:27:09.726Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Consts.cs",
+              "DocumentMoniker": "C:\\Users\\AMIRA\\source\\repos\\CRUDBackend\\DatabandTask\\DatabandTask\\Common\\Consts.cs",
+              "RelativeDocumentMoniker": "DatabandTask\\Common\\Consts.cs",
+              "ToolTip": "C:\\Users\\AMIRA\\source\\repos\\CRUDBackend\\DatabandTask\\DatabandTask\\Common\\Consts.cs",
+              "RelativeToolTip": "DatabandTask\\Common\\Consts.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T08:57:33.074Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "BaseResponse.cs",
+              "DocumentMoniker": "C:\\Users\\AMIRA\\source\\repos\\CRUDBackend\\DatabandTask\\DatabandTask\\Common\\Shared\\BaseResponse.cs",
+              "RelativeDocumentMoniker": "DatabandTask\\Common\\Shared\\BaseResponse.cs",
+              "ToolTip": "C:\\Users\\AMIRA\\source\\repos\\CRUDBackend\\DatabandTask\\DatabandTask\\Common\\Shared\\BaseResponse.cs",
+              "RelativeToolTip": "DatabandTask\\Common\\Shared\\BaseResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAgAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T11:18:03.272Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "UpdateTaskDto.cs",
+              "DocumentMoniker": "C:\\Users\\AMIRA\\source\\repos\\CRUDBackend\\DatabandTask\\DatabandTask\\Dtos\\UpdateTaskDto.cs",
+              "RelativeDocumentMoniker": "DatabandTask\\Dtos\\UpdateTaskDto.cs",
+              "ToolTip": "C:\\Users\\AMIRA\\source\\repos\\CRUDBackend\\DatabandTask\\DatabandTask\\Dtos\\UpdateTaskDto.cs",
+              "RelativeToolTip": "DatabandTask\\Dtos\\UpdateTaskDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T08:41:27.004Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\AMIRA\\source\\repos\\CRUDBackend\\DatabandTask\\DatabandTask\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "DatabandTask\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\AMIRA\\source\\repos\\CRUDBackend\\DatabandTask\\DatabandTask\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "DatabandTask\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T08:09:31.552Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "DatabandTask.csproj",
+              "DocumentMoniker": "C:\\Users\\AMIRA\\Source\\Repos\\CRUDBackend\\DatabandTask\\DatabandTask\\DatabandTask.csproj",
+              "RelativeDocumentMoniker": "DatabandTask\\DatabandTask.csproj",
+              "ToolTip": "C:\\Users\\AMIRA\\Source\\Repos\\CRUDBackend\\DatabandTask\\DatabandTask\\DatabandTask.csproj",
+              "RelativeToolTip": "DatabandTask\\DatabandTask.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-03T08:09:04.484Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 111,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{a80febb4-e7e0-4147-b476-21aaf2453969}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
